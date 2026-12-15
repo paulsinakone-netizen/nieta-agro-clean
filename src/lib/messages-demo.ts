@@ -252,8 +252,10 @@ export function getDemoMessages(otherId: string, myId: string): UiMessage[] {
   ];
 }
 
-/** Si la liste réelle est vide, injecte les conversations de démonstration. */
+/** Si la liste réelle est vide, injecte les conversations de démonstration UNiquement en mode démo. */
 export function withDemoFallback(list: Conversation[], myId: string): Conversation[] {
   if (list.length > 0) return list;
+  // En production avec VITE_DATA_SOURCE="api", pas de données fictives — état vide propre
+  if (import.meta.env.VITE_DATA_SOURCE === "api") return [];
   return getDemoConversations(myId);
 }

@@ -22,9 +22,15 @@ dist-ssr
 # Production build
 .deploy/
 
-# Supabase
-supabase/.temp/
-supabase/functions/.well-known/
+# Supabase SQL files (migraisons de base de données - ne jamais committer)
+supabase-sql.sql
+supabase-sql.sql.bak
+
+# Vercel output directory
+.vercel/
+
+# Ancien projet Nièta Agro
+agroconnect-mali-main/
 
 # Editor directories and files
 .vscode/*

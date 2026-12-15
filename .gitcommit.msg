@@ -1,0 +1,1 @@
+Nièta Agro clean project - VITE_DATA_SOURCE=api, Supabase bqvcdesuvloburyzezxx, RLS sécurité préservée
